@@ -3,6 +3,12 @@
 Renginių įrangos nuomos svetainė – Programų sistemų inžinerijos kursinis projektas
 (A. Pupeikis, M. Stonys, P. Jankauskas, MKDf-23/3).
 
+![Įrangos katalogas](ekrano_vaizdai/01_katalogas.jpg)
+
+| Įrangos puslapis | Mano rezervacijos | Administratorius |
+|---|---|---|
+| ![Įrangos puslapis](ekrano_vaizdai/05_iranga_laisva.jpg) | ![Mano rezervacijos](ekrano_vaizdai/07_mano_rezervacijos.jpg) | ![Rezervacijų valdymas](ekrano_vaizdai/08_admin_rezervacijos.jpg) |
+
 ## Reikalavimai
 
 - PHP 8.1 ar naujesnė (plėtiniai `pdo_mysql`, `fileinfo`)
