@@ -1,0 +1,4 @@
+laiskai/*.log
+nuotraukos/*
+!nuotraukos/.gitkeep
+.DS_Store
